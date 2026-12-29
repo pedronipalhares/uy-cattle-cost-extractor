@@ -1,0 +1,22 @@
+{
+  "name": "Uruguay · Cattle cost",
+  "hosts": [
+    "www.inac.uy"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "uy_cattle_cost",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "UY_CATTLE_COST.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
